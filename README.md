@@ -13,10 +13,6 @@
 
 ## Currently Expanding My Toolkit With
 
-- **Configuration Management:** Ansible
+- **Network Documentation and Automation:** Netbox, Ansible, Terraform, Python
 - **Version Control:** GitHub, GitLab
 - **Containers:** Docker
-
----
-
-- 🔗 [My links (beacons.ai)](https://beacons.ai/bl4cktux89)
